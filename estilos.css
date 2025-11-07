@@ -1,0 +1,42 @@
+body {
+    background: linear-gradient(#FFFFFF, #F5F5DC);
+}
+
+.titulo {
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 100px;
+    color: black;
+    
+}
+.sub {
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 20px;
+    color: black;
+    margin-bottom: 100px;
+    
+}
+.logo {
+    height: auto;
+    width: 150px;
+}
+
+.tex{
+    text-align: center;
+    font-size: 50px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.titulo {
+    text-align: center;
+}
+
+.for { background-image: url('ruta/a/tu/textura.png'); background-repeat: repeat; padding: 20px; /* Añade espacio */ 
+       background: linear-gradient(180deg, #f5f5f5, #e0e0e0); padding: 20px;
+       background-color: #F5F5DC; /* Beige suave */ padding: 20px;
+
+
+
+}
